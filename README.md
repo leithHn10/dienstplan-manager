@@ -2,9 +2,11 @@
 
 **A shift-planning tool that adapts to the store, not the store to the software.**
 
-[![One sick call. The whole plan falls. Click to watch the demo video.](cover.jpg)](demo.mp4)
+![One sick call. The whole plan falls.](cover.jpg)
 
-▶️ [Watch the 1-minute demo video](demo.mp4) (English voice, German subtitles)
+**1-minute demo video** (English voice, German subtitles):
+
+https://github.com/user-attachments/assets/ec5d0a4b-2755-4f50-b69a-eac688c53008
 
 ## The problem
 
